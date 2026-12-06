@@ -400,6 +400,7 @@ LangGPT was inspired by excellent projects:
 - [Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT) — Autonomous AI agents
 - [SoM](https://github.com/SkalskiP/SoM) — Set of Mark prompting
 - [yolov10](https://github.com/THU-MIG/yolov10) — Computer vision innovations
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured global datasets with official toolkits for DeepSeek, Qwen Agent, and LobeChat.
 
 ### Projects Built with LangGPT
 
